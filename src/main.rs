@@ -87,7 +87,7 @@ fn main() {
             break;
         }
     }
-    println!("\n\nPress any key to quit . . .");
+    println!("\n\nPress Enter to quit . . .");
     let mut exit: String = String::new();
     readln!(exit);
 }
